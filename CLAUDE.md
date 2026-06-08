@@ -5,9 +5,10 @@
      Keep this file under ~150 lines — Claude loads it every session.
      See the guide at docs/workflow-guide.html for full documentation. -->
 
-**Project:** [YOUR PROJECT NAME]
-**Institution:** [YOUR INSTITUTION]
+**Project:** [RENAME PER CLONE] -- this repo is a reusable master template
+**Institution:** Duke University
 **Branch:** main
+**Stack:** Python for scraping/wrangling/plots; Stata & R for statistical analysis (task-specified); LaTeX/Beamer authored here, compiled in Overleaf; Quarto for reproducible documents.
 
 ---
 
@@ -16,6 +17,7 @@
 - **Plan first** -- enter plan mode before non-trivial tasks; save plans to `quality_reports/plans/`
 - **Verify after** -- compile/render and confirm output at the end of every task
 - **Single source of truth** -- Beamer `.tex` is authoritative; Quarto `.qmd` derives from it
+- **Language by task** -- Python for large-data scraping, downloading, data manipulation, and plotting; statistical analysis in Stata *or* R (whichever the task specifies); if unspecified, **ask before writing analysis code**. Routing: R → `/data-analysis`, Stata → `/stata-replication`, Python written directly.
 - **Quality gates** -- nothing ships below 80/100
 - **[LEARN] tags** -- when corrected, save `[LEARN:category] wrong → right` to [MEMORY.md](MEMORY.md)
 
