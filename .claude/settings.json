@@ -1,18 +1,20 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
-    "defaultMode": "bypassPermissions",
+    "defaultMode": "default",
     "allow": [
+      "WebSearch",
+      "Read(**)"
+    ],
+    "_disabled_allow": [
       "Edit(**)",
       "Write(**)",
       "MultiEdit(**)",
       "Bash(*)",
-      "WebFetch(*)",
-      "WebSearch",
-      "Read(**)"
+      "WebFetch(*)"
     ],
     "deny": []
-  },
+    },
   "hooks": {
     "Notification": [
       {
